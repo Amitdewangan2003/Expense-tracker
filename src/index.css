@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f0f13;
+  --card: #1a1a24;
+  --soft: #14141d;
+  --hover: #1f1f2b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --border: #2b2b38;
+  --grid: #2d3344;
+}
+
+.light {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --soft: #f8fafc;
+  --hover: #f1f5f9;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #dbe2ea;
+  --grid: #d6dde8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.toast-slide-in {
+  animation: toast-slide-in 0.35s ease-out;
+}
+
+.modal-overlay-animation {
+  animation: modal-fade-in 0.2s ease-out;
+}
+
+.modal-panel-animation {
+  animation: modal-scale-in 0.22s ease-out;
+}
+
+@keyframes toast-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes modal-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
